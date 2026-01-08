@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Study\\Angular-cert\\Code\\dudu_webapp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6392C63E-EF48-472F-9686-D0F46CAFCD7F}|dudu.Infrastructure\\dudu.Infrastructure.csproj|d:\\study\\angular-cert\\code\\dudu_webapp\\dudu.infrastructure\\infrastructuredependency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6392C63E-EF48-472F-9686-D0F46CAFCD7F}|dudu.Infrastructure\\dudu.Infrastructure.csproj|solutionrelative:dudu.infrastructure\\infrastructuredependency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6392C63E-EF48-472F-9686-D0F46CAFCD7F}|dudu.Infrastructure\\dudu.Infrastructure.csproj|d:\\study\\angular-cert\\code\\dudu_webapp\\dudu.infrastructure\\data\\dududbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6392C63E-EF48-472F-9686-D0F46CAFCD7F}|dudu.Infrastructure\\dudu.Infrastructure.csproj|solutionrelative:dudu.infrastructure\\data\\dududbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6392C63E-EF48-472F-9686-D0F46CAFCD7F}|dudu.Infrastructure\\dudu.Infrastructure.csproj|d:\\study\\angular-cert\\code\\dudu_webapp\\dudu.infrastructure\\dudu.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6392C63E-EF48-472F-9686-D0F46CAFCD7F}|dudu.Infrastructure\\dudu.Infrastructure.csproj|solutionrelative:dudu.infrastructure\\dudu.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAAA514B-557C-4016-9144-3EC6C1365D94}|dudu.Domain\\dudu.Domain.csproj|d:\\study\\angular-cert\\code\\dudu_webapp\\dudu.domain\\dudu.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EAAA514B-557C-4016-9144-3EC6C1365D94}|dudu.Domain\\dudu.Domain.csproj|solutionrelative:dudu.domain\\dudu.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE6C67E5-A92D-42F5-A8B8-671CF8AB4704}|dudu.Application\\dudu.Application.csproj|d:\\study\\angular-cert\\code\\dudu_webapp\\dudu.application\\dudu.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BE6C67E5-A92D-42F5-A8B8-671CF8AB4704}|dudu.Application\\dudu.Application.csproj|solutionrelative:dudu.application\\dudu.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAAA514B-557C-4016-9144-3EC6C1365D94}|dudu.Domain\\dudu.Domain.csproj|d:\\study\\angular-cert\\code\\dudu_webapp\\dudu.domain\\entities\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAAA514B-557C-4016-9144-3EC6C1365D94}|dudu.Domain\\dudu.Domain.csproj|solutionrelative:dudu.domain\\entities\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InfrastructureDependency.cs",
+              "DocumentMoniker": "D:\\Study\\Angular-cert\\Code\\dudu_webapp\\dudu.Infrastructure\\InfrastructureDependency.cs",
+              "RelativeDocumentMoniker": "dudu.Infrastructure\\InfrastructureDependency.cs",
+              "ToolTip": "D:\\Study\\Angular-cert\\Code\\dudu_webapp\\dudu.Infrastructure\\InfrastructureDependency.cs",
+              "RelativeToolTip": "dudu.Infrastructure\\InfrastructureDependency.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T23:56:51.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "duduDbContext.cs",
+              "DocumentMoniker": "D:\\Study\\Angular-cert\\Code\\dudu_webapp\\dudu.Infrastructure\\Data\\duduDbContext.cs",
+              "RelativeDocumentMoniker": "dudu.Infrastructure\\Data\\duduDbContext.cs",
+              "ToolTip": "D:\\Study\\Angular-cert\\Code\\dudu_webapp\\dudu.Infrastructure\\Data\\duduDbContext.cs",
+              "RelativeToolTip": "dudu.Infrastructure\\Data\\duduDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T23:54:09.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "dudu.Infrastructure",
+              "DocumentMoniker": "D:\\Study\\Angular-cert\\Code\\dudu_webapp\\dudu.Infrastructure\\dudu.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "dudu.Infrastructure\\dudu.Infrastructure.csproj",
+              "ToolTip": "D:\\Study\\Angular-cert\\Code\\dudu_webapp\\dudu.Infrastructure\\dudu.Infrastructure.csproj",
+              "RelativeToolTip": "dudu.Infrastructure\\dudu.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-07T23:49:45.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "dudu.Application",
+              "DocumentMoniker": "D:\\Study\\Angular-cert\\Code\\dudu_webapp\\dudu.Application\\dudu.Application.csproj",
+              "RelativeDocumentMoniker": "dudu.Application\\dudu.Application.csproj",
+              "ToolTip": "D:\\Study\\Angular-cert\\Code\\dudu_webapp\\dudu.Application\\dudu.Application.csproj",
+              "RelativeToolTip": "dudu.Application\\dudu.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-07T23:51:28.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Users.cs",
+              "DocumentMoniker": "D:\\Study\\Angular-cert\\Code\\dudu_webapp\\dudu.Domain\\Entities\\Users.cs",
+              "RelativeDocumentMoniker": "dudu.Domain\\Entities\\Users.cs",
+              "ToolTip": "D:\\Study\\Angular-cert\\Code\\dudu_webapp\\dudu.Domain\\Entities\\Users.cs",
+              "RelativeToolTip": "dudu.Domain\\Entities\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T23:48:04.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "dudu.Domain",
+              "DocumentMoniker": "D:\\Study\\Angular-cert\\Code\\dudu_webapp\\dudu.Domain\\dudu.Domain.csproj",
+              "RelativeDocumentMoniker": "dudu.Domain\\dudu.Domain.csproj",
+              "ToolTip": "D:\\Study\\Angular-cert\\Code\\dudu_webapp\\dudu.Domain\\dudu.Domain.csproj",
+              "RelativeToolTip": "dudu.Domain\\dudu.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-07T23:46:24.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f53-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
